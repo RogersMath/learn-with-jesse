@@ -1,0 +1,28 @@
+# Learn With Jesse
+
+> Games that teach through play, with plain-English notes on the real science behind them, and a free library of research-backed college teaching techniques, by Jesse Rogers. Content is CC BY 4.0. Independent project, not an official resource of Palm Beach State College. Corrections: pull requests at https://github.com/RogersMath/learn-with-jesse
+
+## Shackleton
+
+- [Shackleton (free browser game on Wavedash)](https://wavedash.com/games/shackleton): Land on the rim of Shackleton crater at the Moon's south pole, choose what the rover's 100 Wh reserve cell is for, then drive in the dark. Free prologue; the full expedition is in development.
+- [Shackleton crater on the Moon: what the science says](https://learnwithjesse.com/summaries/shackleton-crater-science/): size, age and name of the crater, light and darkness at the pole, ice findings, and landing plans as of December 2026. Some details are still being cross-checked.
+
+## Techniques
+
+- [Low-stakes retrieval practice](https://learnwithjesse.com/techniques/retrieval-practice/): How do I get students to remember what I taught after the exam? Evidence: strong. Works with or without AI.
+- [Spaced practice](https://learnwithjesse.com/techniques/spaced-practice/): How should I schedule review so students remember for the final, not just the quiz? Evidence: strong. Works with or without AI.
+- [Worked examples with fading](https://learnwithjesse.com/techniques/worked-examples/): How do I teach students to solve problems in math, accounting, or programming without losing them? Evidence: strong. Works with or without AI.
+- [Peer instruction with concept questions](https://learnwithjesse.com/techniques/peer-instruction/): What can I do in a 200-student lecture to get every student thinking? Evidence: moderate. No AI needed.
+- [Cooperative groups with individual accountability](https://learnwithjesse.com/techniques/cooperative-groups/): How do I make group work fair so one student doesn't do all of it? Evidence: strong. No AI needed.
+- [Explain It Yourself: AI-assisted group projects with individual accountability](https://learnwithjesse.com/techniques/explain-it-yourself/): How do I let students use AI in a group project without losing the learning? Evidence: emerging. Built around AI.
+- [Feedback with a next step](https://learnwithjesse.com/techniques/formative-feedback/): How do I give feedback that students actually use? Evidence: moderate. Works with or without AI.
+- [Transparent assignments (TILT)](https://learnwithjesse.com/techniques/transparent-assignments/): How do I make my assignments clearer for first-generation students? Evidence: emerging. Works with or without AI.
+- [Process-based assessment when students can use AI](https://learnwithjesse.com/techniques/process-based-assessment/): How do I assess student work when they can use AI? Evidence: emerging. Works with or without AI.
+- [Short, interactive instructional video](https://learnwithjesse.com/techniques/video-design/): How do I make my recorded lectures work better for online students? Evidence: moderate. Works with or without AI.
+- [A guardrailed AI tutor for practice](https://learnwithjesse.com/techniques/ai-tutor/): Can I let students use AI to practice without hurting their learning? Evidence: emerging. Built around AI.
+
+## Guides and method
+
+- [How to write a pedagogical justification](https://learnwithjesse.com/guides/pedagogical-justification/): A three-part formula, a worked example, and common mistakes.
+- [Method](https://learnwithjesse.com/method/): How the evidence is labeled and checked, corrections, AI disclosure, license.
+- [All techniques](https://learnwithjesse.com/techniques/): Plain list with evidence labels.
