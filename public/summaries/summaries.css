@@ -1,0 +1,103 @@
+/* Learn With Jesse: summaries stylesheet. Minimal on purpose; restyle here in one place.
+   Contrast targets WCAG 2.1 AAA (7:1 for text, links and focus indicators) in both themes. */
+:root {
+  --bg: #101626;
+  --surface: #1b2338;
+  --text: #f1f3f8;    /* 16:1 on --bg */
+  --muted: #d0d5e1;   /* 11:1 on --bg */
+  --link: #a9c4ff;    /* 9.6:1 on --bg */
+  --visited: #d9b8ff; /* 10:1 on --bg */
+  --rule: #9aa3b8;
+  --focus: #ffd23f;
+  --focus-ring: #101626;
+  color-scheme: dark;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html {
+  font-size: 100%; -webkit-text-size-adjust: 100%; min-height: 100%;
+  background-color: #111a2e;
+  background-image: linear-gradient(170deg, #0c1120 0%, #111a2e 45%, #1a1b36 100%);
+}
+body {
+  margin: 0; color: var(--text);
+  font-family: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+  font-size: 1.1875rem; line-height: 1.65;
+}
+.wrap { max-width: 72rem; margin: 0 auto; padding: 0 1.25rem; }
+a { color: var(--link); text-decoration: underline; text-decoration-thickness: 0.08em; text-underline-offset: 0.18em; }
+a:visited { color: var(--visited); }
+a:hover { text-decoration-thickness: 0.16em; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; box-shadow: 0 0 0 6px var(--focus-ring); }
+.skip { position: absolute; left: -999rem; top: 0; background: var(--text); color: var(--bg); padding: 0.75rem 1rem; z-index: 10; }
+.skip:focus { left: 1rem; top: 1rem; color: var(--bg); }
+
+/* Header and navigation */
+.site-header { border-bottom: 2px solid var(--rule); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.header-row { display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; align-items: center; padding-top: 0.75rem; padding-bottom: 0.75rem; }
+.brand { margin: 0; font-weight: 700; font-size: 1.25rem; }
+.brand a { color: var(--text); text-decoration: none; }
+.nav { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
+.nav a { display: inline-block; min-height: 44px; padding: 0.6rem 0.1rem; }
+.nav a[aria-current="page"] { font-weight: 700; text-decoration-thickness: 0.2em; }
+
+.crumbs ol { list-style: none; margin: 1rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.25rem; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 1rem; }
+.crumbs li + li::before { content: "›"; padding: 0 0.5rem; color: var(--muted); }
+.crumbs a { display: inline-block; padding: 0.5rem 0; min-height: 44px; }
+
+/* Article */
+main { display: block; padding-bottom: 3rem; }
+main:focus { outline: none; }
+.summary-head { max-width: 46rem; }
+.kicker { margin: 1.5rem 0 0.25rem; color: var(--muted); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 1rem; letter-spacing: 0.02em; }
+h1 { font-size: clamp(1.9rem, 1.4rem + 2vw, 2.75rem); line-height: 1.2; margin: 0.25rem 0 0.75rem; }
+h2 { font-size: 1.6rem; line-height: 1.3; margin: 2.75rem 0 0.75rem; padding-top: 0.5rem; border-top: 1px solid var(--rule); }
+h3 { font-size: 1.3rem; line-height: 1.35; margin: 2rem 0 0.5rem; }
+.dek { font-size: 1.3rem; line-height: 1.5; color: var(--muted); margin: 0 0 1.25rem; }
+.prose { max-width: 46rem; }                 /* about 70 characters per line: WCAG 1.4.8 */
+.prose p, .prose li { margin: 0 0 1em; }    /* paragraph spacing 1.5x line height or more */
+.prose li { margin-bottom: 0.6em; }
+p, li, dd { text-align: left; hyphens: manual; }
+blockquote { margin: 1.25rem 0; padding: 0.75rem 1.25rem; border-left: 5px solid var(--rule); background: var(--surface); }
+blockquote p { margin: 0; }
+abbr[title] { text-decoration: underline dotted; }
+
+.facts { display: grid; grid-template-columns: 1fr; gap: 0.35rem; margin: 0 0 1.5rem; padding: 1rem 1.25rem; background: var(--surface); border: 1px solid var(--rule); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 1rem; }
+.facts div { display: grid; grid-template-columns: 8.5rem 1fr; gap: 0.75rem; }
+.facts dt { font-weight: 700; }
+.facts dd { margin: 0; }
+@media (max-width: 34rem) { .facts div { grid-template-columns: 1fr; gap: 0; } }
+
+.toc { max-width: 46rem; padding: 1rem 1.25rem; border: 1px solid var(--rule); }
+.toc-title { border: 0; margin: 0 0 0.5rem; padding: 0; font-size: 1.2rem; }
+.toc ol { margin: 0; padding-left: 1.5rem; }
+.toc li { margin: 0.15rem 0; }
+.toc a { display: inline-block; padding: 0.55rem 0; min-height: 44px; box-sizing: border-box; }
+
+.qa-list, .glossary { margin: 0; }
+.qa, .term { margin: 0 0 1.1rem; }
+.qa dt, .term dt { font-weight: 700; }
+.qa dd, .term dd { margin: 0.2rem 0 0; }
+.source-note { margin: 0 0 1.5rem; padding: 0.75rem 1.25rem; border: 2px solid var(--rule); background: var(--surface); }
+.say { color: var(--muted); font-style: italic; }
+.cite-this { margin-top: 2.5rem; padding: 1rem 1.25rem; background: var(--surface); font-size: 1rem; }
+
+/* Index */
+.progress { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 1rem; }
+.works { list-style: none; padding: 0; margin: 0; }
+.work { padding: 0.8rem 0; border-bottom: 1px solid var(--rule); }
+.work > a, .work-title { font-size: 1.15rem; font-weight: 700; }
+.work > a { display: inline-block; min-height: 44px; padding: 0.4rem 0; box-sizing: border-box; }
+.brand a, .site-footer a, .skip { display: inline-block; min-height: 44px; padding-top: 0.5rem; padding-bottom: 0.5rem; box-sizing: border-box; }
+.prose a.list-link { display: inline-block; min-height: 44px; padding: 0.5rem 0; box-sizing: border-box; }
+.work-meta { margin: 0.3rem 0 0; color: var(--muted); font-size: 1rem; }
+.tag { display: inline-block; margin: 0.25rem 0.4rem 0 0; padding: 0 0.45rem; border: 1px solid var(--rule); border-radius: 0.25rem; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 0.9rem; color: var(--text); }
+
+.site-footer { border-top: 2px solid var(--rule); padding: 1.5rem 0 2.5rem; font-size: 1rem; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.site-footer p { max-width: 46rem; }
+
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; animation: none !important; } }
+@media print {
+  .site-header, .site-footer, .crumbs, .toc, .skip { display: none; }
+  body { font-size: 12pt; background: #fff; color: #000; }
+  a { color: #000; }
+}

@@ -1,0 +1,9 @@
+// Cloudflare deploys the static files in ./public. No server code.
+{
+  "name": "autumn-surf-2e1a",
+  "compatibility_date": "2026-10-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}
