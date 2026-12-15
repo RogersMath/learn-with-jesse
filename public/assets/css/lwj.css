@@ -5,11 +5,11 @@
 @font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/inter-latin-700-normal.woff2) format('woff2')}
 
 :root{
-  --black:#101626; --black-2:#1A2236; --white:#F3F4F1; --paper:#FBFBF9; --card:#FFFFFF;
+  --black:#0B0B0C; --black-2:#1A1A1C; --white:#F3F4F1; --paper:#FBFBF9; --card:#FFFFFF;
   --green:#15A15A; --green-hover:#18B465;
   --green-text:#0F7A44;        /* green as text on light, 5:1 on paper */
-  --grey-dark-bg:#9DA2AD;      /* secondary text on dark, 7:1 */
-  --ink-2:#4A505C;             /* secondary text on light, 7:1 */
+  --grey-dark-bg:#A6A6A6;      /* secondary text on dark, 8:1 */
+  --ink-2:#4D4D4D;             /* secondary text on light, 8:1 */
   --rule:#D9DBD5; --rule-dark:rgba(243,244,241,.16);
   --font:'Inter','Helvetica Neue',Arial,system-ui,sans-serif;
   --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:48px; --s6:64px; --s7:96px;
@@ -53,7 +53,7 @@ p{margin:0}
 .burger svg{width:24px;height:24px}
 @media (min-width:860px){ .links{display:flex} .burger{display:none} }
 dialog.menu{margin:0;inset:0 0 0 auto;height:100%;max-height:none;width:min(340px,88vw);border:0;padding:0;background:var(--black);color:var(--white)}
-dialog.menu::backdrop{background:rgba(16,22,38,.6)}
+dialog.menu::backdrop{background:rgba(0,0,0,.65)}
 .menu .inner{display:flex;flex-direction:column;height:100%;padding:calc(env(safe-area-inset-top,0px) + 8px) var(--s2) var(--s3)}
 .menu .head{display:flex;align-items:center;justify-content:space-between;height:var(--header)}
 .menu ul{list-style:none;margin:var(--s1) 0 0;padding:0}
