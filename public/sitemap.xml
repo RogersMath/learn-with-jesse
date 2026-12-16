@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://learnwithjesse.com/</loc><lastmod>2026-12-14</lastmod><priority>1.0</priority></url>
-<url><loc>https://learnwithjesse.com/techniques/</loc><lastmod>2026-10-15</lastmod><priority>0.6</priority></url>
+<url><loc>https://learnwithjesse.com/</loc><lastmod>2026-12-15</lastmod><priority>1.0</priority></url>
+<url><loc>https://learnwithjesse.com/techniques/</loc><lastmod>2026-12-15</lastmod><priority>0.6</priority></url>
 <url><loc>https://learnwithjesse.com/techniques/retrieval-practice/</loc><lastmod>2026-10-15</lastmod><priority>0.8</priority></url>
 <url><loc>https://learnwithjesse.com/techniques/spaced-practice/</loc><lastmod>2026-10-15</lastmod><priority>0.8</priority></url>
 <url><loc>https://learnwithjesse.com/techniques/worked-examples/</loc><lastmod>2026-10-15</lastmod><priority>0.8</priority></url>
@@ -13,7 +13,9 @@
 <url><loc>https://learnwithjesse.com/techniques/process-based-assessment/</loc><lastmod>2026-10-15</lastmod><priority>0.8</priority></url>
 <url><loc>https://learnwithjesse.com/techniques/video-design/</loc><lastmod>2026-10-15</lastmod><priority>0.8</priority></url>
 <url><loc>https://learnwithjesse.com/techniques/ai-tutor/</loc><lastmod>2026-10-15</lastmod><priority>0.8</priority></url>
-<url><loc>https://learnwithjesse.com/guides/pedagogical-justification/</loc><lastmod>2026-10-15</lastmod><priority>0.6</priority></url>
-<url><loc>https://learnwithjesse.com/method/</loc><lastmod>2026-10-15</lastmod><priority>0.6</priority></url>
-<url><loc>https://learnwithjesse.com/summaries/shackleton-crater-science/</loc><lastmod>2026-12-14</lastmod><priority>0.9</priority></url>
+<url><loc>https://learnwithjesse.com/guides/pedagogical-justification/</loc><lastmod>2026-12-15</lastmod><priority>0.6</priority></url>
+<url><loc>https://learnwithjesse.com/method/</loc><lastmod>2026-12-15</lastmod><priority>0.6</priority></url>
+<url><loc>https://learnwithjesse.com/summaries/shackleton-crater-science/</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority></url>
+<url><loc>https://learnwithjesse.com/terms/</loc><lastmod>2026-12-15</lastmod><priority>0.3</priority></url>
+<url><loc>https://learnwithjesse.com/privacy/</loc><lastmod>2026-12-15</lastmod><priority>0.3</priority></url>
 </urlset>
