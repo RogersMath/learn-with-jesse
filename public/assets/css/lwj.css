@@ -24,7 +24,7 @@
   --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:48px; --s6:64px; --s7:96px;
   --t-xs:13px; --t-sm:15px; --t-md:17px; --t-lg:20px; --t-xl:24px; --t-2xl:clamp(28px,4vw,40px);
   --radius:20px; --radius-sm:12px;
-  /* older names still used by a few inline styles */
+  /* older names, kept so older markup keeps working */
   --white:var(--text); --black:var(--bg); --grey-dark-bg:var(--muted); --green-text:var(--green);
   color-scheme:dark;
 }
@@ -69,12 +69,11 @@ b,strong{font-weight:700}
 .site-nav ul{display:flex;gap:4px;margin:0;padding:0;list-style:none}
 .site-nav a,.subnav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;color:var(--muted);font-size:var(--t-sm);font-weight:700;text-decoration:none;white-space:nowrap}
 .site-nav a:hover,.subnav a:hover{color:var(--text);background:var(--surface)}
-.site-nav a[aria-current="page"],.subnav a[aria-current="page"]{color:var(--text);background:var(--surface-2)}
+.site-nav a[aria-current],.subnav a[aria-current]{color:var(--text);background:var(--surface-2)}
 @media (max-width:719px){
   .site-header .bar{padding-block:4px 6px}
-  .site-nav{margin-left:-10px;width:calc(100% + 20px);overflow-x:auto;scrollbar-width:none}
-  .site-nav::-webkit-scrollbar{display:none}
-  .site-nav ul{gap:0}
+  .site-nav{margin-left:-10px;width:calc(100% + 20px)}
+  .site-nav ul{flex-wrap:wrap;gap:0}
   .site-nav a{padding:0 10px}
 }
 .subnav{border-bottom:1px solid var(--edge);background:var(--bg)}
@@ -108,7 +107,7 @@ b,strong{font-weight:700}
 .card p,.tile p{color:var(--muted)}
 .card h3 a,.tile h3 a{color:var(--text);text-decoration:none}
 .card h3 a:hover,.tile h3 a:hover{color:var(--green);text-decoration:underline}
-.tile .tag{justify-self:start}
+.tile .tag,.card>.ev{justify-self:start}
 .link-list{list-style:none;margin:0;padding:0;display:grid;gap:2px}
 .link-list a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
 
@@ -183,6 +182,7 @@ b,strong{font-weight:700}
 .prose p,.prose li{color:var(--text);overflow-wrap:anywhere}
 .prose ul,.prose ol{margin:0;padding-left:1.25rem}
 .prose li::marker{color:var(--green)}
+.prose code{font-size:.88em;padding:1px 6px;border-radius:6px;background:var(--surface-2);color:var(--text)}
 .prose a{color:var(--green)}
 .layout .prose{display:grid;gap:var(--s5)}
 .layout .prose section{display:grid;gap:var(--s2);align-content:start;min-width:0}
