@@ -20,14 +20,15 @@ The Shackleton crater notes are in [`public/summaries/shackleton-crater-science/
 | `public/summaries/shackleton-crater-science/` | Shackleton crater on the Moon: what the science says |
 | `public/techniques/` | Teaching techniques for college faculty |
 | `public/guides/`, `public/method/` | Justification guide and method pages for the techniques |
-| `public/assets/` | Stylesheets, fonts, images |
+| `public/terms/`, `public/privacy/` | Terms of use and privacy policy |
+| `public/assets/` | The one stylesheet (`css/lwj.css`), the finder and copy-button script (`js/site.js`), fonts, images |
 
-The site is plain HTML and CSS. The home page and the crater notes need no JavaScript.
+The site is plain HTML and CSS, with one stylesheet for every page. Its look follows the LWJ promo shorts: near-black `#0B0B0C`, off-white `#F3F4F1`, grey `#C4C4C4`, green `#3DD680` as the only accent, and Inter ExtraBold headlines. Only the faculty pages (techniques, guide and method) load JavaScript, for the finder and the copy buttons; everything else works without it.
 
 ## How it goes live
 
 Cloudflare builds from the `main` branch: every merge to `main` is deployed to learnwithjesse.com as static files from `public/`, using the settings in `wrangler.jsonc`. `public/_headers` sets security and caching headers.
 
-## Licence
+## License
 
-Text is licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): share and adapt it with credit to Learn With Jesse. Quoted source texts keep their own status. Inter is used under the SIL Open Font License (`public/assets/fonts/OFL-Inter.txt`). The Shackleton key art is from the game and is not covered by CC BY.
+Text is licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): share and adapt it with credit to Learn With Jesse. Quoted source texts keep their own status. Inter is used under the SIL Open Font License (`public/assets/fonts/OFL-Inter.txt`). The Shackleton key art is from the game and is not covered by CC BY, nor are the Learn With Jesse name and logo. The CC BY button (`public/assets/cc-by.svg`) is from Creative Commons' [cc-assets](https://github.com/creativecommons/cc-assets) and is used under the [Creative Commons trademark policy](https://creativecommons.org/policies#trademark).

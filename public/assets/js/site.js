@@ -1,19 +1,43 @@
-/* Learn With Jesse — shared behavior: menu dialog and copy-to-clipboard buttons. No dependencies. */
+/* Learn With Jesse: technique finder and copy-to-clipboard buttons. No dependencies, nothing stored or sent. */
 (function () {
   'use strict';
 
-  /* ---------- menu ---------- */
-  var dlg = document.getElementById('menu'), open = document.getElementById('menuOpen'), close = document.getElementById('menuClose');
-  if (dlg && open && close) {
-    if (typeof dlg.showModal !== 'function') { open.hidden = true; }
-    else {
-      open.addEventListener('click', function () { dlg.showModal(); open.setAttribute('aria-expanded', 'true'); });
-      var shut = function () { if (dlg.open) dlg.close(); };
-      close.addEventListener('click', shut);
-      dlg.addEventListener('close', function () { open.setAttribute('aria-expanded', 'false'); open.focus(); });
-      dlg.addEventListener('click', function (e) { if (e.target === dlg) shut(); });
-      Array.prototype.forEach.call(dlg.querySelectorAll('a'), function (a) { a.addEventListener('click', shut); });
+  /* ---------- technique finder (techniques page) ---------- */
+  var form = document.getElementById('finder-form');
+  if (form) {
+    var items = [].slice.call(document.querySelectorAll('.tlist li[data-ev]'));
+    var groups = [].slice.call(document.querySelectorAll('.library .group'));
+    var count = document.getElementById('finder-count'), empty = document.getElementById('finder-empty');
+    var val = function (n) { var c = form.querySelector('input[name="' + n + '"]:checked'); return c ? c.value : ''; };
+    var apply = function () {
+      var ev = val('ev'), ai = val('ai'), dl = val('delivery'), sz = val('size'), pr = val('prep'), n = 0;
+      items.forEach(function (li) {
+        var d = li.dataset, ok = true;
+        if (ev && d.ev !== ev) ok = false;
+        if (ai === 'none' && d.ai === 'built') ok = false;
+        if (ai === 'uses' && d.ai === 'none') ok = false;
+        if (dl && (' ' + d.delivery + ' ').indexOf(' ' + dl + ' ') < 0) ok = false;
+        if (sz === 'large' && d.size !== 'any') ok = false;
+        if (pr === 'hour' && d.prep !== 'hour') ok = false;
+        if (pr === 'hours' && d.prep === 'project') ok = false;
+        li.hidden = !ok; if (ok) n++;
+      });
+      groups.forEach(function (g) { g.hidden = !g.querySelector('li[data-ev]:not([hidden])'); });
+      count.textContent = n === items.length ? 'Showing all ' + n + ' techniques' : 'Showing ' + n + ' of ' + items.length + ' techniques';
+      empty.hidden = n > 0;
+    };
+    var panel = document.getElementById('finder-filters');
+    if (panel && window.matchMedia) {
+      var wide = window.matchMedia('(min-width: 760px)');
+      if (!wide.matches) panel.open = false;
+      var widen = function (e) { if (e.matches) panel.open = true; };
+      if (wide.addEventListener) wide.addEventListener('change', widen); else if (wide.addListener) wide.addListener(widen);
     }
+    form.hidden = false;
+    form.addEventListener('change', apply);
+    form.addEventListener('reset', function () { setTimeout(apply, 0); });
+    form.addEventListener('submit', function (e) { e.preventDefault(); });
+    apply();
   }
 
   /* ---------- copy buttons ---------- */

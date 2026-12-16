@@ -1,6 +1,6 @@
 # Learn With Jesse
 
-> Games that teach through play, with plain-English notes on the real science behind them, and a free library of research-backed college teaching techniques, by Jesse Rogers. Content is CC BY 4.0. Independent project, not an official resource of Palm Beach State College. Corrections: pull requests at https://github.com/RogersMath/learn-with-jesse
+> Games that teach through play, with plain-English notes on the real science behind them, and a free library of research-backed college teaching techniques, by Jesse Rogers. Text is CC BY 4.0; game art, the logo and fonts are excluded. Independent project, not an official resource of Palm Beach State College. Corrections: pull requests at https://github.com/RogersMath/learn-with-jesse
 
 ## Shackleton
 
@@ -25,4 +25,9 @@
 
 - [How to write a pedagogical justification](https://learnwithjesse.com/guides/pedagogical-justification/): A three-part formula, a worked example, and common mistakes.
 - [Method](https://learnwithjesse.com/method/): How the evidence is labeled and checked, corrections, AI disclosure, license.
-- [All techniques](https://learnwithjesse.com/techniques/): Plain list with evidence labels.
+- [All techniques](https://learnwithjesse.com/techniques/): Every technique with its evidence label, plus a finder that filters by evidence, AI use, delivery, class size and setup time.
+
+## About
+
+- [Terms of use](https://learnwithjesse.com/terms/): Reuse under CC BY 4.0 with credit; game art, logo, fonts and quoted sources excluded.
+- [Privacy](https://learnwithjesse.com/privacy/): No accounts, forms, ads, tracking scripts or cookies of its own; hosted by Cloudflare.

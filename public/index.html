@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Learn With Jesse: Shackleton, a free Moon landing game, and the science behind it</title>
+<title>Shackleton: a free Moon landing game | Learn With Jesse</title>
 <meta name="description" content="Play Shackleton, a free browser game set at the Moon's south pole, read the science behind it, and find research-backed teaching techniques for college faculty.">
 <link rel="canonical" href="https://learnwithjesse.com/">
-<meta name="theme-color" content="#0c1120">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0b0c">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Learn With Jesse">
 <meta property="og:title" content="Shackleton: land on the rim of Shackleton crater">
@@ -17,8 +18,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/site.css">
-<link rel="preload" as="image" href="/assets/shackleton-cover-1200.webp" imagesrcset="/assets/shackleton-cover-800.webp 800w, /assets/shackleton-cover-1200.webp 1200w" imagesizes="(min-width: 60rem) 38rem, 100vw" type="image/webp">
+<link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/lwj.css?v=022a0085">
+<link rel="preload" as="image" href="/assets/shackleton-cover-1200.webp" imagesrcset="/assets/shackleton-cover-800.webp 800w, /assets/shackleton-cover-1200.webp 1200w" imagesizes="(min-width: 61.25rem) 34rem, 100vw" type="image/webp">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -53,32 +56,26 @@
 }
 </script>
 </head>
-<body>
+<body class="home">
 <a class="skip" href="#main">Skip to content</a>
-
 <header class="site-header">
-  <div class="wrap header-row">
-    <a class="brand" href="/">
-      <svg viewBox="10 -4 156 142" aria-hidden="true" focusable="false"><path d="M14 0H30V118H162V134H14Z" fill="#F3F4F1"/><path d="M60 107.26V54.477L57.256 44H38.649L56.652 112.738Z" fill="#9DA2AD"/><path d="M82 71.26L104.547 108.155L162 0H141.618L103.453 71.845L82 36.74L63.348 67.262L60 54.477V107.26Z" fill="#15A15A"/></svg>
-      <span>Learn <em>With</em> Jesse</span>
-    </a>
-    <nav aria-label="Main">
-      <ul class="nav">
-        <li><a href="#shackleton">Shackleton</a></li>
-        <li><a href="/summaries/shackleton-crater-science/">The science</a></li>
-        <li><a href="/techniques/">Teaching techniques</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
+  <div class="wrap bar">
+    <a class="brand" href="/"><svg viewBox="10 -4 156 142" aria-hidden="true" focusable="false"><path d="M14 0H30V118H162V134H14Z" fill="#F3F4F1"/><path d="M60 107.26V54.477L57.256 44H38.649L56.652 112.738Z" fill="#9DA2AD"/><path d="M82 71.26L104.547 108.155L162 0H141.618L103.453 71.845L82 36.74L63.348 67.262L60 54.477V107.26Z" fill="#15A15A"/></svg><span>Learn <span class="with">With</span> Jesse</span></a>
+    <nav class="site-nav" aria-label="Main"><ul><li><a href="/#shackleton">Shackleton</a></li><li><a href="/summaries/shackleton-crater-science/">Science</a></li><li><a href="/techniques/">Teaching</a></li><li><a href="/#contact">Contact</a></li></ul></nav>
   </div>
 </header>
-
 <main id="main">
-  <section id="shackleton" aria-labelledby="game-title">
-    <div class="wrap hero">
-      <div>
-        <p class="kicker">New game · <em>Free</em> in your browser</p>
-        <h1 id="game-title">Land on the rim of Shackleton crater.</h1>
+  <section id="shackleton" class="hero" aria-labelledby="game-title">
+    <div class="wrap hero-stage">
+      <figure class="hero-art">
+        <picture>
+          <source type="image/webp" srcset="/assets/shackleton-cover-800.webp 800w, /assets/shackleton-cover-1200.webp 1200w" sizes="(min-width: 61.25rem) 34rem, 100vw">
+          <img src="/assets/shackleton-cover-1200.jpg" srcset="/assets/shackleton-cover-800.jpg 800w, /assets/shackleton-cover-1200.jpg 1200w" sizes="(min-width: 61.25rem) 34rem, 100vw" width="1200" height="675" alt="Shackleton key art: a lunar lander touching down on grey, cratered ground under a black sky, with Earth low on the horizon.">
+        </picture>
+      </figure>
+      <div class="hero-card">
+        <p class="kicker">New game · Free in your browser</p>
+        <h1 id="game-title">Land on the rim of <em>Shackleton crater</em>.</h1>
         <p class="lead">Then choose what your last battery is for.</p>
         <p class="muted">Bring a lander down at the Moon's south pole. The rover's reserve cell holds 100 Wh, and it will not do both jobs, so the choice is yours. Then drive in one-sixth gravity, with headlamps in the dark.</p>
         <ul class="facts-line" aria-label="About the game">
@@ -88,79 +85,85 @@
         </ul>
         <p class="actions">
           <a class="btn btn-primary" href="https://wavedash.com/games/shackleton">Play Shackleton free<span class="visually-hidden"> on Wavedash</span></a>
-          <a class="btn btn-ghost" href="/summaries/shackleton-crater-science/">The science behind it</a>
+          <a class="btn btn-secondary" href="/summaries/shackleton-crater-science/">The science behind it</a>
         </p>
-        <p class="muted note">The game is on Wavedash. The full expedition is in development and will unlock on the same page.</p>
+        <p class="small">The game is on Wavedash. The full expedition is in development and will unlock on the same page.</p>
+        <p class="small">Teaching college? <a href="#faculty">Go to the teaching techniques</a>.</p>
       </div>
-      <figure>
-        <picture>
-          <source type="image/webp" srcset="/assets/shackleton-cover-800.webp 800w, /assets/shackleton-cover-1200.webp 1200w" sizes="(min-width: 60rem) 38rem, 100vw">
-          <img src="/assets/shackleton-cover-1200.jpg" srcset="/assets/shackleton-cover-800.jpg 800w, /assets/shackleton-cover-1200.jpg 1200w" sizes="(min-width: 60rem) 38rem, 100vw" width="1200" height="675" alt="Shackleton key art: a lunar lander touching down on grey, cratered ground under a black sky, with Earth low on the horizon.">
-        </picture>
-      </figure>
     </div>
   </section>
 
   <section id="science" aria-labelledby="science-title">
     <div class="wrap">
-      <p class="kicker">The real place</p>
-      <h2 id="science-title">A crater at the bottom of the Moon</h2>
-      <p>Shackleton crater sits almost exactly on the Moon's south pole. Space agencies keep studying the region because parts of the rim are sunlit most of the time, which could supply power, and the dark floor may hold ice for water and fuel.</p>
+      <div class="section-head">
+        <p class="kicker">The real place</p>
+        <h2 id="science-title">A crater at the <em>bottom of the Moon</em></h2>
+        <p>Shackleton crater sits almost exactly on the Moon's south pole. Space agencies keep studying the region because parts of the rim are sunlit most of the time, which could supply power, and the dark floor may hold ice for water and fuel.</p>
+      </div>
       <ul class="stats">
-        <li><span class="stat">21 km wide</span>and a little over 4 km deep, measured by NASA's Lunar Reconnaissance Orbiter.</li>
-        <li><span class="stat">Below 110 K</span>on the floor all year, by published estimates: about minus 163 °C.</li>
-        <li><span class="stat">Ice? Unsettled</span>Some results suggest a little ice on the floor; others found none at the surface.</li>
+        <li><span class="label grey">Size</span><span class="stat">21 km</span>wide and a little over 4 km deep, measured by NASA's Lunar Reconnaissance Orbiter.</li>
+        <li><span class="label grey">Floor temperature</span><span class="stat">Below 110 K</span>all year, by published estimates: about minus 163 °C.</li>
+        <li><span class="label grey">Ice on the floor</span><span class="stat">Unsettled</span>Some results suggest a little ice; others found none at the surface.</li>
       </ul>
       <p class="note-box">Some details are still being cross-checked. Experts who want to file a correction can <a href="https://github.com/RogersMath/learn-with-jesse">submit a pull request on GitHub</a>.</p>
-      <p><a class="more" href="/summaries/shackleton-crater-science/">Read the plain-English guide to Shackleton crater and plans for landing near it</a></p>
+      <p><a class="more-link" href="/summaries/shackleton-crater-science/">Read the plain-English guide to Shackleton crater and plans for landing near it</a></p>
     </div>
   </section>
 
-  <section id="more" aria-labelledby="more-title">
-    <span id="finder"></span>
+  <section id="faculty" aria-labelledby="faculty-title">
     <div class="wrap">
-      <p class="kicker">Also here</p>
-      <h2 id="more-title">More on the site</h2>
-      <div class="cards">
-        <div class="card">
-          <h3>Teaching techniques for college faculty</h3>
-          <p>Eleven research-backed techniques, each labeled by the strength of its evidence, with when it works, when it doesn't, and a justification to paste into a lesson plan.</p>
-          <ul class="link-list">
-            <li><a href="/techniques/">Browse the techniques</a></li>
-            <li><a href="/guides/pedagogical-justification/">Write a pedagogical justification</a></li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>Learning from games</h3>
-          <p>Games built to teach through play, with plain-English notes on the real science or history behind them, and their sources. Shackleton's notes come first.</p>
-          <ul class="link-list">
-            <li><a href="/summaries/shackleton-crater-science/">Notes on Shackleton crater</a></li>
-            <li><a href="https://github.com/RogersMath/learn-with-jesse">Corrections and source on GitHub</a></li>
-          </ul>
-        </div>
+      <div class="section-head">
+        <p class="kicker">For college faculty</p>
+        <h2 id="faculty-title">Teaching techniques, <em>labeled by evidence</em></h2>
+        <p>Eleven research-backed techniques, each with when it works, when it doesn't, and a pedagogical justification you can paste into a lesson plan or course form. Filter them by evidence, AI use, delivery, class size and setup time.</p>
+      </div>
+      <ul class="picks">
+        <li><div class="card"><span class="ev strong">Strong evidence</span><h3><a href="/techniques/retrieval-practice/">Low-stakes retrieval practice</a></h3><p class="q">How do I get students to remember what I taught after the exam?</p></div></li>
+        <li><div class="card"><span class="ev strong">Strong evidence</span><h3><a href="/techniques/worked-examples/">Worked examples with fading</a></h3><p class="q">How do I teach students to solve problems in math, accounting, or programming without losing them?</p></div></li>
+        <li><div class="card"><span class="ev emerging">Emerging evidence</span><h3><a href="/techniques/ai-tutor/">A guardrailed AI tutor for practice</a></h3><p class="q">Can I let students use AI to practice without hurting their learning?</p></div></li>
+      </ul>
+      <p class="actions">
+        <a class="btn btn-primary" href="/techniques/#finder">Find a technique</a>
+        <a class="btn btn-secondary" href="/guides/pedagogical-justification/">Write a pedagogical justification</a>
+      </p>
+    </div>
+  </section>
+
+  <section id="play" aria-labelledby="play-title">
+    <div class="wrap">
+      <div class="endcard">
+        <svg viewBox="10 -4 156 142" aria-hidden="true" focusable="false"><path d="M14 0H30V118H162V134H14Z" fill="#F3F4F1"/><path d="M60 107.26V54.477L57.256 44H38.649L56.652 112.738Z" fill="#9DA2AD"/><path d="M82 71.26L104.547 108.155L162 0H141.618L103.453 71.845L82 36.74L63.348 67.262L60 54.477V107.26Z" fill="#15A15A"/></svg>
+        <h2 id="play-title"><span class="big">Play Shackleton</span> <span class="free">Free</span></h2>
+        <p class="small">Free prologue · no download · runs in your browser</p>
+        <a class="btn btn-primary" href="https://wavedash.com/games/shackleton">Play on Wavedash</a>
       </div>
     </div>
   </section>
 
   <section id="contact" aria-labelledby="contact-title">
     <div class="wrap">
-      <h2 id="contact-title">Found an error, or have an idea?</h2>
-      <p>Some details are still being cross-checked. If you know the subject and spot an error, please submit a correction as a pull request on GitHub. For anything else, message me on LinkedIn.</p>
-      <p class="actions"><a class="btn btn-primary" href="https://github.com/RogersMath/learn-with-jesse">Submit a correction on GitHub</a> <a class="btn btn-ghost" href="https://www.linkedin.com/in/jesse-rogers-42256797">Message me on LinkedIn</a></p>
+      <div class="section-head">
+        <p class="kicker">Contact</p>
+        <h2 id="contact-title">Found an error, or have an idea?</h2>
+        <p>Some details are still being cross-checked. If you know the subject and spot an error, please submit a correction as a pull request on GitHub. For anything else, message me on LinkedIn.</p>
+      </div>
+      <p class="actions"><a class="btn btn-primary" href="https://github.com/RogersMath/learn-with-jesse">Submit a correction on GitHub</a> <a class="btn btn-secondary" href="https://www.linkedin.com/in/jesse-rogers-42256797">Message me on LinkedIn</a></p>
     </div>
   </section>
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
-    <ul class="link-list">
-      <li><a href="https://wavedash.com/games/shackleton">Shackleton on Wavedash</a></li>
-      <li><a href="/techniques/">Teaching techniques</a></li>
-      <li><a href="https://github.com/RogersMath/learn-with-jesse">Corrections on GitHub</a></li>
-      <li><a href="/method/">Method</a></li>
-      <li><a href="https://www.linkedin.com/in/jesse-rogers-42256797">LinkedIn</a></li>
-    </ul>
-    <p>Learn With Jesse is an independent project by Jesse Rogers. It is not an official resource of Palm Beach State College. Content is licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: share and adapt it with credit. Research, drafting and checking used AI assistance; see the <a href="/method/#ai-disclosure">method page</a>. Updated 14 December 2026.</p>
+    <div class="foot-top">
+      <a class="brand" href="/"><svg viewBox="10 -4 156 142" aria-hidden="true" focusable="false"><path d="M14 0H30V118H162V134H14Z" fill="#F3F4F1"/><path d="M60 107.26V54.477L57.256 44H38.649L56.652 112.738Z" fill="#9DA2AD"/><path d="M82 71.26L104.547 108.155L162 0H141.618L103.453 71.845L82 36.74L63.348 67.262L60 54.477V107.26Z" fill="#15A15A"/></svg><span>Learn <span class="with">With</span> Jesse</span></a>
+      <nav class="foot-nav" aria-label="Footer">
+        <div><p class="label">Games and science</p><ul><li><a href="https://wavedash.com/games/shackleton">Shackleton on Wavedash</a></li><li><a href="/summaries/shackleton-crater-science/">Shackleton crater science</a></li></ul></div>
+        <div><p class="label">For faculty</p><ul><li><a href="/techniques/">Teaching techniques</a></li><li><a href="/guides/pedagogical-justification/">Justification guide</a></li><li><a href="/method/">Method and corrections</a></li></ul></div>
+        <div><p class="label">About</p><ul><li><a href="/terms/">Terms of use</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="https://github.com/RogersMath/learn-with-jesse">Corrections on GitHub</a></li><li><a href="https://www.linkedin.com/in/jesse-rogers-42256797" rel="noopener">LinkedIn</a></li></ul></div>
+      </nav>
+    </div>
+    <div class="license"><a class="cc" href="https://creativecommons.org/licenses/by/4.0/" rel="license"><img src="/assets/cc-by.svg" width="88" height="31" alt="Creative Commons Attribution 4.0 license (CC BY 4.0)"></a><p>Text on this site is licensed <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>: share and adapt it with credit to Learn With Jesse. Game art, logos, fonts and quoted sources are not covered; see the <a href="/terms/#reuse">terms of use</a>.</p></div>
+    <p class="fine">Learn With Jesse is an independent project by Jesse Rogers. It is not an official resource of Palm Beach State College. Research, drafting and checking used AI assistance; see the <a href="/method/#ai-disclosure">method page</a>. Updated December 15, 2026.</p>
   </div>
 </footer>
 </body>
