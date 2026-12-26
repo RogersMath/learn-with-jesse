@@ -18,6 +18,7 @@ The Shackleton crater notes are in [`public/summaries/shackleton-crater-science/
 |---|---|
 | `public/index.html` | Home page, featuring the game [Shackleton](https://wavedash.com/games/shackleton) |
 | `public/summaries/shackleton-crater-science/` | Shackleton crater on the Moon: what the science says |
+| `public/games/machiavelli/` | Sources for the game series *Your Humble Servant, Machiavelli*; `great-charter/` has the line-by-line page and `.bib`/`.ris` files |
 | `public/techniques/` | Teaching techniques for college faculty |
 | `public/guides/`, `public/method/` | Justification guide and method pages for the techniques |
 | `public/terms/`, `public/privacy/` | Terms of use and privacy policy |
