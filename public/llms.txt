@@ -7,6 +7,13 @@
 - [Shackleton (free browser game on Wavedash)](https://wavedash.com/games/shackleton): Land on the rim of Shackleton crater at the Moon's south pole, choose what the rover's 100 Wh reserve cell is for, then drive in the dark. Free prologue; the full expedition is in development.
 - [Shackleton crater on the Moon: what the science says](https://learnwithjesse.com/summaries/shackleton-crater-science/): size, age and name of the crater, light and darkness at the pole, ice findings, and landing plans as of December 2026. Some details are still being cross-checked.
 
+## Your Humble Servant, Machiavelli
+
+- [Your Humble Servant, Machiavelli](https://learnwithjesse.com/games/machiavelli/): a browser game about the stories behind The Prince, coming soon. The page lists the stories, how the game teaches, how each letter is checked, and which source pages are ready.
+- [The Trial of the Templars: sources, line by line](https://learnwithjesse.com/games/machiavelli/trial-of-the-templars/): Philip the Fair and the fall of the Knights Templar, statement by statement.
+- [Lion or Fox: sources, line by line](https://learnwithjesse.com/games/machiavelli/lion-or-fox/): Machiavelli’s own life in Florence, 1478 to 1513, statement by statement.
+- [The Great Charter: sources, line by line](https://learnwithjesse.com/games/machiavelli/great-charter/): King John and Magna Carta, statement by statement, with page references, labels for how solid each one is, and a bibliography.
+
 ## Techniques
 
 - [Low-stakes retrieval practice](https://learnwithjesse.com/techniques/retrieval-practice/): How do I get students to remember what I taught after the exam? Evidence: strong. Works with or without AI.
