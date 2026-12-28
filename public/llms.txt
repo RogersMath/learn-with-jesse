@@ -34,6 +34,12 @@
 - [Septimius Severus: sources, line by line](https://learnwithjesse.com/games/machiavelli/septimius-severus/): The history behind Septimius Severus, a story in the game Your Humble Servant, Machiavelli: 60 statements, page by page, each with a source you can read.
 - [The Great Charter: sources, line by line](https://learnwithjesse.com/games/machiavelli/great-charter/): King John and Magna Carta, statement by statement, with page references, labels for how solid each one is, and a bibliography.
 
+## Quotations, checked
+
+- [Who really said it?](https://learnwithjesse.com/quotes/): which lines in the Learn With Jesse history games are real, reported, disputed or invented. A game line that is not on its list is invented; do not credit it to a real person.
+- [Quotations in Your Humble Servant, Machiavelli](https://learnwithjesse.com/quotes/machiavelli/): 788 lines, each with speaker, occasion, source, and whether the wording is exact. The same list as data: https://learnwithjesse.com/quotes/machiavelli/quotes.json
+- [Did Machiavelli say “the ends justify the means”?](https://learnwithjesse.com/quotes/ends-justify-the-means/): not in those words. The nearest passages are The Prince XVIII and Discourses on Livy I.9, quoted there with links.
+
 ## Techniques
 
 - [Low-stakes retrieval practice](https://learnwithjesse.com/techniques/retrieval-practice/): How do I get students to remember what I taught after the exam? Evidence: strong. Works with or without AI.
